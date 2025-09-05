@@ -375,6 +375,7 @@ p {
 .about .container {
     position: relative;
     z-index: 2;
+    padding: 0 60px;
 }
 
 .about-description {
@@ -443,6 +444,7 @@ p {
 .chart .container {
     position: relative;
     z-index: 2;
+    padding: 0 60px;
 }
 
 .chart h2 {
@@ -498,6 +500,7 @@ p {
 .memes .container {
     position: relative;
     z-index: 2;
+    padding: 0 60px;
 }
 
 .memes h2 {
@@ -566,6 +569,7 @@ p {
 .links .container {
     position: relative;
     z-index: 2;
+    padding: 0 60px;
 }
 
 .links h2 {
@@ -786,5 +790,12 @@ p {
     .chart-wrapper {
         height: 400px;
         transform: rotate(0deg);
+    }
+    
+    .about .container,
+    .chart .container,
+    .memes .container,
+    .links .container {
+        padding: 0 30px;
     }
 }
