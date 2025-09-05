@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>underdog - Once an Underdog..Always an Underdog!!</title>
+    
+    <!-- Meta tags -->
+    <meta name="description" content="underdog - community driven, vibes first, fun memes. Once an Underdog..Always an Underdog!!">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="">
+    <meta property="og:title" content="underdog - Once an Underdog..Always an Underdog!!">
+    <meta property="og:description" content="community driven, vibes first, fun memes">
+    <meta property="og:image" content="./assets/logo/logo.png">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="">
+    <meta property="twitter:title" content="underdog - Once an Underdog..Always an Underdog!!">
+    <meta property="twitter:description" content="community driven, vibes first, fun memes">
+    <meta property="twitter:image" content="./assets/logo/logo.png">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./assets/logo/logo.png">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Skip to content link for accessibility -->
+    <a href="#hero" class="skip-link">Skip to main content</a>
+    
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="./assets/logo/logo2.png" alt="underdog logo - no one believes in this" width="120" height="80">
+            </div>
+            <nav class="nav">
+                <a href="#about">About</a>
+                <a href="#memes">Memes</a>
+                <a href="#links">Links</a>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- Hero Section -->
+    <main>
+        <section id="hero" class="hero">
+            <div class="container">
+                <h1 class="hero-title">underdog</h1>
+                <p class="hero-tagline">Once an Underdog..Always an Underdog!!</p>
+                
+                <div class="contract-section">
+                    <label for="contract-address">Contract Address:</label>
+                    <div class="contract-wrapper">
+                        <code id="contract-address" class="contract-address">REPLACE_WITH_CA</code>
+                        <button id="copy-btn" class="copy-btn" aria-label="Copy contract address">Copy</button>
+                    </div>
+                </div>
+                
+                <div class="hero-buttons">
+                    <a href="#" class="btn btn-primary" data-action="buy" target="_blank" rel="noopener">Buy on Bonk.fun</a>
+                    <a href="#" class="btn btn-secondary" data-action="dex" target="_blank" rel="noopener">View on Dexscreener</a>
+                    <a href="#" class="btn btn-secondary" data-action="x" target="_blank" rel="noopener">Follow on X</a>
+                </div>
+                
+                <div class="hero-illustration">
+                    <img src="./assets/logo/logo.png" alt="underdog - no one believes in this" class="hero-logo">
+                </div>
+            </div>
+        </section>
+        
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <h2>About</h2>
+                <p class="about-description">
+                    underdog embodies the true spirit of community-driven cryptocurrency. We're all about good vibes, 
+                    fun memes, and bringing together those who believe in the underdog story. No promises, 
+                    just pure entertainment and community spirit. This is for the underdogs, by the underdogs.
+                </p>
+                
+                <div class="features">
+                    <div class="feature-card">
+                        <h3>Fair Launch</h3>
+                        <p>Launched fairly with no presale or team allocation</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Community Memes</h3>
+                        <p>Driven by community creativity and humor</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Simple Token</h3>
+                        <p>Straightforward tokenomics, no complexity</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Chart Section -->
+        <section id="chart" class="chart">
+            <div class="container">
+                <h2>Live Chart</h2>
+                <div class="chart-wrapper">
+                    <iframe 
+                        src="https://dexscreener.com/solana/cuar9cygcsr4hvvbyctb1qhzkc8uugrt8rqrc4nbyaoa?embed=1&theme=dark&trades=0&info=0" 
+                        frameborder="0" 
+                        allow="fullscreen" 
+                        allowfullscreen
+                        loading="lazy"
+                        title="Dexscreener Chart">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Memes Gallery -->
+        <section id="memes" class="memes">
+            <div class="container">
+                <h2>Memes</h2>
+                <div id="memes-gallery" class="memes-gallery">
+                    <!-- Memes will be loaded by JavaScript -->
+                </div>
+            </div>
+        </section>
+        
+        <!-- Links Section -->
+        <section id="links" class="links">
+            <div class="container">
+                <h2>Links</h2>
+                <div class="links-grid">
+                    <a href="#" class="link-item" data-action="buy" target="_blank" rel="noopener">
+                        <span>Bonk.fun</span>
+                    </a>
+                    <a href="#" class="link-item" data-action="dex" target="_blank" rel="noopener">
+                        <span>Dexscreener</span>
+                    </a>
+                    <a href="#" class="link-item" data-action="x" target="_blank" rel="noopener">
+                        <span>X / Twitter</span>
+                    </a>
+                    <a href="#" class="link-item" data-action="telegram" target="_blank" rel="noopener">
+                        <span>Telegram</span>
+                    </a>
+                    <a href="#" class="link-item" data-action="community" target="_blank" rel="noopener">
+                        <span>Community</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="current-year"></span> underdog • "no one believes in this"</p>
+        </div>
+    </footer>
+    
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+        <div class="lightbox-content">
+            <button id="lightbox-close" class="lightbox-close" aria-label="Close lightbox">&times;</button>
+            <img id="lightbox-image" src="" alt="">
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
